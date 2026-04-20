@@ -1,79 +1,119 @@
-import { Link } from "react-router-dom";
 import { useEffect, useState } from "react";
 import { fetchHealth } from "../api/client";
+import {
+  HeroSection,
+  FeatureGrid,
+  FeatureCard,
+  StatusBadge,
+  SearchIcon,
+  SituationIcon,
+  QuizIcon,
+} from "../components/home";
+
+/**
+ * Feature configuration for the homepage.
+ * Each feature represents a main module of the application.
+ */
+const FEATURES = [
+  {
+    id: "search",
+    icon: <SearchIcon size={24} />,
+    title: "Zoeken & filteren",
+    description:
+      "Doorzoek alle verkeersborden met geavanceerde filters op categorie, vorm, kleur en thema. Bekijk details direct in een overzichtelijk paneel.",
+    highlights: [
+      "Filter op categorie en tags",
+      "Zoek op code of trefwoord",
+      "Directe detail weergave",
+    ],
+    to: "/browse",
+    ctaText: "Open zoeken",
+    variant: "primary" as const,
+  },
+  {
+    id: "situations",
+    icon: <SituationIcon size={24} />,
+    title: "Situaties",
+    description:
+      "Leer verkeersborden in context. Ontdek welke borden bij elkaar horen op de snelweg, rotonde, bij parkeren en meer.",
+    highlights: [
+      "Thematische groepering",
+      "Contextgebonden leren",
+      "Complete uitleg per situatie",
+    ],
+    to: "/situations",
+    ctaText: "Bekijk situaties",
+    variant: "default" as const,
+  },
+  {
+    id: "quiz",
+    icon: <QuizIcon size={24} />,
+    title: "Quiz",
+    description:
+      "Test je kennis met interactieve quizvragen. Koppel afbeeldingen aan uitleg en andersom, gericht op begrip in het verkeer.",
+    highlights: [
+      "Plaatje naar uitleg",
+      "Uitleg naar plaatje",
+      "Direct feedback",
+    ],
+    to: "/quiz",
+    ctaText: "Start quiz",
+    variant: "accent" as const,
+  },
+];
 
 export function HomePage() {
-  const [health, setHealth] = useState<string | null>(null);
+  const [health, setHealth] = useState<{
+    status: "loading" | "online" | "offline";
+    text: string;
+  }>({ status: "loading", text: "Verbinding maken..." });
 
   useEffect(() => {
     fetchHealth()
       .then((h) =>
-        setHealth(`${h.signs} borden · ${h.situations} situaties geladen`)
+        setHealth({
+          status: "online",
+          text: `${h.signs} borden en ${h.situations} situaties beschikbaar`,
+        })
       )
       .catch(() =>
-        setHealth(
-          "API niet bereikbaar. Start vanuit de map «plugin»: npm install && npm run install:all && npm run dev"
-        )
+        setHealth({
+          status: "offline",
+          text: "API niet bereikbaar. Start: npm run dev in /plugin",
+        })
       );
   }, []);
 
   return (
     <div className="page-home">
-      <section className="hero">
-        <p className="hero-eyebrow">GelijkGeslaagd · Theorie</p>
-        <h1 className="hero-title">Verkeersborden oefenen</h1>
-        <p className="hero-text muted">
-          Zoek en filter op categorie en tags, leer per situatie, of test je kennis
-          met de quiz — gericht op <strong>betekenis</strong>, niet op uit het hoofd
-          leren van codes.
-        </p>
-        {health && (
-          <p className="hero-status" data-api={health.includes("API niet") ? "off" : "on"}>
-            {health}
-          </p>
-        )}
-      </section>
+      <HeroSection
+        eyebrow="GelijkGeslaagd Theorie"
+        title="Verkeersborden oefenen"
+        description={
+          <>
+            Zoek en filter op categorie en tags, leer per situatie, of test je
+            kennis met de quiz — gericht op <strong>betekenis</strong>, niet op
+            uit het hoofd leren van codes.
+          </>
+        }
+        status={<StatusBadge status={health.status} text={health.text} />}
+      />
 
-      <div className="home-grid">
-        <article className="feature-card">
-          <div className="feature-icon" aria-hidden>
-            🔍
-          </div>
-          <h2 className="feature-title">Zoeken & filteren</h2>
-          <p className="feature-text muted">
-            Alle borden doorzoeken, filteren op categorie, vorm, kleur en thema. Tik op
-            een kaart voor details in een paneel.
-          </p>
-          <Link to="/browse" className="btn feature-cta">
-            Open zoeken
-          </Link>
-        </article>
-        <article className="feature-card">
-          <div className="feature-icon" aria-hidden>
-            📍
-          </div>
-          <h2 className="feature-title">Situaties</h2>
-          <p className="feature-text muted">
-            Thema&apos;s zoals snelweg, rotonde of parkeren: welke borden horen bij
-            welke context.
-          </p>
-          <Link to="/situations" className="btn secondary feature-cta">
-            Bekijk situaties
-          </Link>
-        </article>
-        <article className="feature-card feature-card--accent">
-          <div className="feature-icon" aria-hidden>
-            ✓
-          </div>
-          <h2 className="feature-title">Quiz</h2>
-          <p className="feature-text muted">
-            Plaatje ↔ uitleg: trainen wat een bord <em>betekent</em> in het verkeer.
-          </p>
-          <Link to="/quiz" className="btn feature-cta">
-            Start quiz
-          </Link>
-        </article>
-      </div>
+      <FeatureGrid columns={3}>
+        {FEATURES.map((feature) => (
+          <FeatureCard
+            key={feature.id}
+            id={feature.id}
+            icon={feature.icon}
+            title={feature.title}
+            description={feature.description}
+            highlights={feature.highlights}
+            to={feature.to}
+            ctaText={feature.ctaText}
+            variant={feature.variant}
+          />
+        ))}
+      </FeatureGrid>
     </div>
   );
 }
