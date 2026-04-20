@@ -1,0 +1,25 @@
+# See also: github/gitignore.example
+
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+
+.env
+.env.*
+!.env.example
+
+*.log
+.DS_Store
+Thumbs.db
+
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+.idea/
+.vscode/
+
+# Archives (use Releases instead)
+*.zip

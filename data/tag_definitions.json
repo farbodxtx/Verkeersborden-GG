@@ -1,0 +1,262 @@
+{
+  "tags": [
+    {
+      "slug": "theme_bebakening",
+      "label_nl": "Thema: Bebakening",
+      "label_en": "Theme: Bebakening",
+      "kind": "theme"
+    },
+    {
+      "slug": "theme_bebouwde_kom",
+      "label_nl": "Thema: Bebouwde kom",
+      "label_en": "Theme: Bebouwde kom",
+      "kind": "theme"
+    },
+    {
+      "slug": "theme_bewegwijzering",
+      "label_nl": "Thema: Bewegwijzering",
+      "label_en": "Theme: Bewegwijzering",
+      "kind": "theme"
+    },
+    {
+      "slug": "theme_elektronische_matrixsignalering",
+      "label_nl": "Thema: Elektronische matrixsignalering",
+      "label_en": "Theme: Elektronische matrixsignalering",
+      "kind": "theme"
+    },
+    {
+      "slug": "theme_gesloten_verklaring",
+      "label_nl": "Thema: Gesloten-verklaring",
+      "label_en": "Theme: Gesloten-verklaring",
+      "kind": "theme"
+    },
+    {
+      "slug": "theme_informatie",
+      "label_nl": "Thema: Informatie",
+      "label_en": "Theme: Informatie",
+      "kind": "theme"
+    },
+    {
+      "slug": "theme_onderborden",
+      "label_nl": "Thema: Onderborden",
+      "label_en": "Theme: Onderborden",
+      "kind": "theme"
+    },
+    {
+      "slug": "theme_overige_geboden_en_verboden",
+      "label_nl": "Thema: Overige geboden en verboden",
+      "label_en": "Theme: Overige geboden en verboden",
+      "kind": "theme"
+    },
+    {
+      "slug": "theme_parkeren_en_stilstaan",
+      "label_nl": "Thema: Parkeren en stilstaan",
+      "label_en": "Theme: Parkeren en stilstaan",
+      "kind": "theme"
+    },
+    {
+      "slug": "theme_rijrichting",
+      "label_nl": "Thema: Rijrichting",
+      "label_en": "Theme: Rijrichting",
+      "kind": "theme"
+    },
+    {
+      "slug": "theme_snelheid",
+      "label_nl": "Thema: Snelheid",
+      "label_en": "Theme: Snelheid",
+      "kind": "theme"
+    },
+    {
+      "slug": "theme_verkeersregelingen",
+      "label_nl": "Thema: Verkeersregelingen",
+      "label_en": "Theme: Verkeersregelingen",
+      "kind": "theme"
+    },
+    {
+      "slug": "theme_verkeersregels",
+      "label_nl": "Thema: Verkeersregels",
+      "label_en": "Theme: Verkeersregels",
+      "kind": "theme"
+    },
+    {
+      "slug": "theme_voorrang",
+      "label_nl": "Thema: Voorrang",
+      "label_en": "Theme: Voorrang",
+      "kind": "theme"
+    },
+    {
+      "slug": "theme_waarschuwing",
+      "label_nl": "Thema: Waarschuwing",
+      "label_en": "Theme: Waarschuwing",
+      "kind": "theme"
+    },
+    {
+      "slug": "kleur_blauw",
+      "label_nl": "Kleur: Blauw",
+      "label_en": "Color: Blauw",
+      "kind": "facet"
+    },
+    {
+      "slug": "kleur_geel",
+      "label_nl": "Kleur: Geel",
+      "label_en": "Color: Geel",
+      "kind": "facet"
+    },
+    {
+      "slug": "kleur_grijs",
+      "label_nl": "Kleur: Grijs",
+      "label_en": "Color: Grijs",
+      "kind": "facet"
+    },
+    {
+      "slug": "kleur_oranje",
+      "label_nl": "Kleur: Oranje",
+      "label_en": "Color: Oranje",
+      "kind": "facet"
+    },
+    {
+      "slug": "kleur_rood",
+      "label_nl": "Kleur: Rood",
+      "label_en": "Color: Rood",
+      "kind": "facet"
+    },
+    {
+      "slug": "kleur_wit",
+      "label_nl": "Kleur: Wit",
+      "label_en": "Color: Wit",
+      "kind": "facet"
+    },
+    {
+      "slug": "kleur_zwart",
+      "label_nl": "Kleur: Zwart",
+      "label_en": "Color: Zwart",
+      "kind": "facet"
+    },
+    {
+      "slug": "vorm_acht_hoeking",
+      "label_nl": "Vorm: 8-hoeking",
+      "label_en": "Shape: 8-hoeking",
+      "kind": "facet"
+    },
+    {
+      "slug": "vorm_driehoek",
+      "label_nl": "Vorm: Driehoek",
+      "label_en": "Shape: Driehoek",
+      "kind": "facet"
+    },
+    {
+      "slug": "vorm_rechthoek",
+      "label_nl": "Vorm: Rechthoek",
+      "label_en": "Shape: Rechthoek",
+      "kind": "facet"
+    },
+    {
+      "slug": "vorm_rond",
+      "label_nl": "Vorm: Rond",
+      "label_en": "Shape: Rond",
+      "kind": "facet"
+    },
+    {
+      "slug": "vorm_vierkant",
+      "label_nl": "Vorm: Vierkant",
+      "label_en": "Shape: Vierkant",
+      "kind": "facet"
+    },
+    {
+      "slug": "exit",
+      "label_nl": "Afrit / uitrit",
+      "label_en": "Exit / junction",
+      "kind": "context"
+    },
+    {
+      "slug": "brug",
+      "label_nl": "Brug",
+      "label_en": "Bridge",
+      "kind": "context"
+    },
+    {
+      "slug": "eenrichting",
+      "label_nl": "Eenrichting",
+      "label_en": "One-way",
+      "kind": "context"
+    },
+    {
+      "slug": "fietspad",
+      "label_nl": "Fiets / snorfiets",
+      "label_en": "Cycle / moped path",
+      "kind": "context"
+    },
+    {
+      "slug": "kruispunt",
+      "label_nl": "Kruispunt",
+      "label_en": "Intersection",
+      "kind": "context"
+    },
+    {
+      "slug": "openbaar_vervoer",
+      "label_nl": "Openbaar vervoer",
+      "label_en": "Public transport",
+      "kind": "context"
+    },
+    {
+      "slug": "parkeren",
+      "label_nl": "Parkeren / stilstaan",
+      "label_en": "Parking / stopping",
+      "kind": "context"
+    },
+    {
+      "slug": "rotonde",
+      "label_nl": "Rotonde",
+      "label_en": "Roundabout",
+      "kind": "context"
+    },
+    {
+      "slug": "school",
+      "label_nl": "School / kinderen",
+      "label_en": "School / children",
+      "kind": "context"
+    },
+    {
+      "slug": "highway",
+      "label_nl": "Snelweg / hoofdwegen",
+      "label_en": "Highway / main roads",
+      "kind": "context"
+    },
+    {
+      "slug": "spoorweg",
+      "label_nl": "Spoorweg",
+      "label_en": "Railway",
+      "kind": "context"
+    },
+    {
+      "slug": "street",
+      "label_nl": "Stad / straat",
+      "label_en": "Urban / street",
+      "kind": "context"
+    },
+    {
+      "slug": "tunnel",
+      "label_nl": "Tunnel",
+      "label_en": "Tunnel",
+      "kind": "context"
+    },
+    {
+      "slug": "verkeerslicht",
+      "label_nl": "Verkeerslichten",
+      "label_en": "Traffic lights",
+      "kind": "context"
+    },
+    {
+      "slug": "voetganger",
+      "label_nl": "Voetgangers",
+      "label_en": "Pedestrians",
+      "kind": "context"
+    },
+    {
+      "slug": "voorrang",
+      "label_nl": "Voorrang",
+      "label_en": "Right of way",
+      "kind": "context"
+    }
+  ]
+}

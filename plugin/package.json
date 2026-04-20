@@ -1,0 +1,14 @@
+{
+  "name": "verkeersborden-plugin",
+  "private": true,
+  "scripts": {
+    "predev": "node scripts/free-api-port.cjs",
+    "dev": "concurrently -n api,ui -c blue,green \"npm run dev --prefix api\" \"npm run dev --prefix frontend\"",
+    "free-port": "node scripts/free-api-port.cjs",
+    "install:all": "npm install --prefix api && npm install --prefix frontend"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "kill-port": "^2.0.1"
+  }
+}
